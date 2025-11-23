@@ -1,0 +1,13 @@
+/* Ensure body has no default margins */
+body {
+  margin: 0;
+}
+
+/* Make the App container full-width and center its child */
+.App {
+  min-height: 100vh;           /* optional: full height */
+  display: flex;
+  justify-content: center;     /* horizontal center */
+  align-items: flex-start;     /* vertical position (change to center if you want vertical centering) */
+  padding-top: 50px;           /* optional spacing from top */
+}
